@@ -1,0 +1,6 @@
+{
+  "name": "Tàng Kinh Các – Thư viện tri thức số THPT",
+  "description": "Thư viện tri thức số chuẩn mực dành cho học sinh THPT Việt Nam (Lớp 10 – Kết nối tri thức với cuộc sống), tích hợp công thức KaTeX, bài học trọng tâm và góc học tập cá nhân.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
